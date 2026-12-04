@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T04:28:39+00:00",
+  "updated_at": "2026-12-04T05:24:21+00:00",
   "stats": {
     "sources": 15,
     "detail_pages": 157,
@@ -8,7 +8,7 @@
     "indeed_candidate_links": 0,
     "errors": 5,
     "found": 110,
-    "new": 13,
+    "new": 0,
     "profile_configured": false,
     "generated_pdfs": 0,
     "search_area": {
