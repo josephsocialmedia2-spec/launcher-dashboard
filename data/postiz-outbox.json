@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T15:36:16.508233+01:00",
+  "generated_at": "2026-12-06T15:36:19.767709+01:00",
   "status": "NOT_FOUND",
   "rule": "Non creare credenziali o nuove integrazioni social. Produrre una outbox finche l'installazione Postiz esistente non e tecnicamente mappata.",
   "drafts": [
