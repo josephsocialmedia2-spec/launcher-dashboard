@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-03T09:03:27.060435+00:00",
+  "started_at": "2026-12-09T22:27:13.005668+00:00",
   "scanner_version": 4,
   "geography": {
     "center": "Susa",
@@ -13,7 +13,7 @@
       "km_from_susa": 0.0,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=ss090&RicCro=1",
       "status": "OK",
-      "links": 6,
+      "links": 5,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -23,8 +23,8 @@
       "km_from_susa": 1.4,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=mmpntr1336&RicCro=1",
       "status": "OK",
-      "links": 7,
-      "new": 1,
+      "links": 5,
+      "new": 0,
       "pages_checked": 1,
       "http_status": 200
     },
@@ -98,7 +98,7 @@
       "pages_checked": 1,
       "http_status": 200,
       "warnings": [
-        "https://servizionline.hspromilaprod.hypersicapp.net/cmsnovalesa/portale/albopretorio/albopretorioconsultazione.aspx?P=400: ReadTimeout"
+        "https://servizionline.hspromilaprod.hypersicapp.net/cmsnovalesa/portale/albopretorio/albopretorioconsultazione.aspx?P=400: HTTPError"
       ]
     },
     {
@@ -132,9 +132,10 @@
       "status": "OK",
       "links": 0,
       "new": 0,
-      "pages_checked": 3,
+      "pages_checked": 2,
       "http_status": 200,
       "warnings": [
+        "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoncenisio/listaservizi.aspx?U=1&S=200: HTTPError",
         "https://siciportal.apkappa.it/comuni/moncenisio/: ConnectTimeout"
       ]
     },
@@ -173,7 +174,7 @@
       "km_from_susa": 12.4,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=snddr1352&RicCro=1",
       "status": "OK",
-      "links": 3,
+      "links": 2,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -189,8 +190,8 @@
       "http_status": 200
     }
   ],
-  "new_records": 1,
+  "new_records": 0,
   "baseline_imported": 0,
   "errors": 0,
-  "finished_at": "2026-12-03T09:05:18.735870+00:00"
+  "finished_at": "2026-12-09T22:28:33.475881+00:00"
 }
