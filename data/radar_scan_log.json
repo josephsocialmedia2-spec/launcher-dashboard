@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-09T22:27:13.005668+00:00",
+  "started_at": "2026-12-16T17:59:00.667497+00:00",
   "scanner_version": 4,
   "geography": {
     "center": "Susa",
@@ -13,7 +13,7 @@
       "km_from_susa": 0.0,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=ss090&RicCro=1",
       "status": "OK",
-      "links": 5,
+      "links": 4,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -23,7 +23,7 @@
       "km_from_susa": 1.4,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=mmpntr1336&RicCro=1",
       "status": "OK",
-      "links": 5,
+      "links": 2,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -35,15 +35,18 @@
       "status": "OK",
       "links": 0,
       "new": 0,
-      "pages_checked": 5,
-      "http_status": 200
+      "pages_checked": 4,
+      "http_status": 200,
+      "warnings": [
+        "https://www.halleyweb.com/c001149/mc/mc_p_ricerca.php?servizio=: ConnectionError"
+      ]
     },
     {
       "comune": "Gravere",
       "km_from_susa": 3.2,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=grvr1245&RicCro=1",
       "status": "OK",
-      "links": 4,
+      "links": 3,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -83,7 +86,7 @@
       "km_from_susa": 5.8,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=chmnt1123&RicCro=1",
       "status": "OK",
-      "links": 4,
+      "links": 3,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -95,11 +98,8 @@
       "status": "OK",
       "links": 0,
       "new": 0,
-      "pages_checked": 1,
-      "http_status": 200,
-      "warnings": [
-        "https://servizionline.hspromilaprod.hypersicapp.net/cmsnovalesa/portale/albopretorio/albopretorioconsultazione.aspx?P=400: HTTPError"
-      ]
+      "pages_checked": 2,
+      "http_status": 200
     },
     {
       "comune": "Bussoleno",
@@ -122,8 +122,12 @@
       "status": "OK",
       "links": 0,
       "new": 0,
-      "pages_checked": 4,
-      "http_status": 200
+      "pages_checked": 2,
+      "http_status": 200,
+      "warnings": [
+        "https://halleyweb.com/c001076/mc/mc_matri_gridev_messi.php?x=&servizio=&bck=: ConnectionError",
+        "https://www.halleyweb.com/c001076/mc/mc_gridev_messi.php?x=&servizio=&bck=: ConnectionError"
+      ]
     },
     {
       "comune": "Moncenisio",
@@ -132,10 +136,9 @@
       "status": "OK",
       "links": 0,
       "new": 0,
-      "pages_checked": 2,
+      "pages_checked": 3,
       "http_status": 200,
       "warnings": [
-        "https://servizionline.hspromilaprod.hypersicapp.net/cmsmoncenisio/listaservizi.aspx?U=1&S=200: HTTPError",
         "https://siciportal.apkappa.it/comuni/moncenisio/: ConnectTimeout"
       ]
     },
@@ -193,5 +196,5 @@
   "new_records": 0,
   "baseline_imported": 0,
   "errors": 0,
-  "finished_at": "2026-12-09T22:28:33.475881+00:00"
+  "finished_at": "2026-12-16T18:00:38.051162+00:00"
 }
