@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-16T17:59:00.667497+00:00",
+  "started_at": "2026-12-23T14:54:45.130068+00:00",
   "scanner_version": 4,
   "geography": {
     "center": "Susa",
@@ -13,7 +13,7 @@
       "km_from_susa": 0.0,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=ss090&RicCro=1",
       "status": "OK",
-      "links": 4,
+      "links": 6,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -23,7 +23,7 @@
       "km_from_susa": 1.4,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=mmpntr1336&RicCro=1",
       "status": "OK",
-      "links": 2,
+      "links": 0,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -46,7 +46,7 @@
       "km_from_susa": 3.2,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=grvr1245&RicCro=1",
       "status": "OK",
-      "links": 3,
+      "links": 2,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -86,7 +86,7 @@
       "km_from_susa": 5.8,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=chmnt1123&RicCro=1",
       "status": "OK",
-      "links": 3,
+      "links": 0,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -177,7 +177,7 @@
       "km_from_susa": 12.4,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=snddr1352&RicCro=1",
       "status": "OK",
-      "links": 2,
+      "links": 1,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -196,5 +196,5 @@
   "new_records": 0,
   "baseline_imported": 0,
   "errors": 0,
-  "finished_at": "2026-12-16T18:00:38.051162+00:00"
+  "finished_at": "2026-12-23T14:56:37.699991+00:00"
 }
