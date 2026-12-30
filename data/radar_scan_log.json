@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-23T14:54:45.130068+00:00",
+  "started_at": "2026-12-30T15:09:01.491858+00:00",
   "scanner_version": 4,
   "geography": {
     "center": "Susa",
@@ -13,7 +13,7 @@
       "km_from_susa": 0.0,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=ss090&RicCro=1",
       "status": "OK",
-      "links": 6,
+      "links": 12,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -177,7 +177,7 @@
       "km_from_susa": 12.4,
       "url": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?CE=snddr1352&RicCro=1",
       "status": "OK",
-      "links": 1,
+      "links": 0,
       "new": 0,
       "pages_checked": 1,
       "http_status": 200
@@ -196,5 +196,5 @@
   "new_records": 0,
   "baseline_imported": 0,
   "errors": 0,
-  "finished_at": "2026-12-23T14:56:37.699991+00:00"
+  "finished_at": "2026-12-30T15:10:39.202400+00:00"
 }
